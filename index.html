@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fathima Banu | Research Portfolio</title>
+  <meta name="description" content="Research portfolio of Fathima Banu in Fuzzy Logic and Intelligent Systems.">
+  <style>
+    :root {
+      --bg: #050816;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --line: rgba(255,255,255,0.12);
+      --panel: rgba(255,255,255,0.06);
+      --cyan: #22d3ee;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    .bg-glow::before, .bg-glow::after {
+      content: "";
+      position: fixed;
+      border-radius: 999px;
+      filter: blur(120px);
+      z-index: -1;
+      opacity: 0.35;
+    }
+    .bg-glow::before {
+      width: 540px; height: 540px; left: -200px; top: -180px; background: var(--cyan);
+    }
+    .bg-glow::after {
+      width: 520px; height: 520px; right: -180px; bottom: -180px; background: var(--purple);
+    }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(10px);
+      background: rgba(5, 8, 22, 0.7);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; letter-spacing: 0.2px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      color: var(--muted);
+      border: 1px solid transparent;
+      background: transparent;
+      border-radius: 999px;
+      padding: 8px 12px;
+      cursor: pointer;
+      text-transform: capitalize;
+    }
+    .tab-btn.active {
+      background: #ffffff;
+      color: #111827;
+      border-color: #ffffff;
+    }
+    .tab-btn:hover { border-color: var(--line); }
+    section { display: none; padding: 42px 0; }
+    section.active { display: block; }
+    .hero {
+      min-height: 78vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 4.2rem);
+      margin: 0;
+      line-height: 1.1;
+    }
+    .hero .accent { color: var(--cyan); }
+    .hero p { color: var(--muted); max-width: 760px; margin: 16px auto 0; }
+    .hero-actions { margin-top: 22px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn.primary {
+      background: var(--cyan);
+      color: #001018;
+      border-color: transparent;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .center { text-align: center; }
+    .metric-val { color: var(--cyan); font-size: 2rem; margin-top: 6px; font-weight: 800; }
+    .network-wrap {
+      position: relative;
+      overflow: hidden;
+      padding: 22px;
+    }
+    .network-wrap::before {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: rgba(34, 211, 238, 0.16);
+      filter: blur(90px);
+      border-radius: 999px;
+      top: -120px;
+      left: -60px;
+    }
+    .network-wrap > * { position: relative; }
+    .network {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+    .profile-head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+    .profile-head img {
+      width: 60px;
+      height: 60px;
+      border-radius: 999px;
+      object-fit: cover;
+      border: 2px solid rgba(34,211,238,.4);
+    }
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+  </style>
+</head>
+<body class="bg-glow">
+  <header>
+    <div class="container header-inner">
+      <div class="brand">Fathima Banu</div>
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="home">home</button>
+        <button class="tab-btn" data-tab="about">about</button>
+        <button class="tab-btn" data-tab="research">research</button>
+        <button class="tab-btn" data-tab="collaboration">collaboration</button>
+        <button class="tab-btn" data-tab="contact">contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="active">
+      <div class="hero">
+        <div>
+          <h1>Research in <span class="accent">Intelligent Systems</span></h1>
+          <p>Fuzzy Logic • Multi-Criteria Decision Making • AI Decision Systems • Sustainability Analytics</p>
+          <div class="hero-actions">
+            <button class="btn primary" data-jump="research">Explore Research</button>
+            <button class="btn" data-jump="collaboration">Collaboration</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Researcher</h2>
+      <div class="card">
+        <p>Fathima Banu focuses on fuzzy logic systems, multi-criteria decision making, and intelligent computational frameworks applied to healthcare, energy, urban planning, and sustainability.</p>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research Impact Dashboard</h2>
+      <div class="grid">
+        <div class="card center"><div>Publications</div><div class="metric-val">11</div></div>
+        <div class="card center"><div>Citations</div><div class="metric-val">120</div></div>
+        <div class="card center"><div>h-index</div><div class="metric-val">6</div></div>
+      </div>
+      <div class="card" style="margin-top:14px;">
+        <h3>Research Theme Map</h3>
+        <p style="color: var(--muted);">Fuzzy Logic -> MCDM -> AI Systems -> Healthcare / Energy / Urban Intelligence</p>
+      </div>
+    </section>
+
+    <section id="collaboration">
+      <h2>Collaboration Network</h2>
+      <div class="card network-wrap">
+        <div class="profile-head">
+          <img src="profile.jpg" alt="Fathima Banu" onerror="this.src='https://ui-avatars.com/api/?name=Fathima+Banu&background=0f766e&color=fff&size=128'">
+          <span>Fathima Banu (Research Hub)</span>
+        </div>
+        <div class="network">
+          <div class="card">S. Petchimuthu<br><small>Frequent Collaborator</small></div>
+          <div class="card">H. Kamaci<br><small>Frequent Collaborator</small></div>
+          <div class="card">T. Senapati<br><small>Frequent Collaborator</small></div>
+          <div class="card">B. Palpandi<br><small>Frequent Collaborator</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <div class="contact-links">
+          <a href="mailto:fathimams1999@gmail.com">Email: fathimams1999@gmail.com</a>
+          <a href="https://scholar.google.com/citations?user=X1uT2D4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar Profile</a>
+          <a href="https://orcid.org/0009-0008-6299-2734" target="_blank" rel="noopener noreferrer">ORCID Profile</a>
+          <a href="https://fathimabanu-research.com" target="_blank" rel="noopener noreferrer">Website</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const sections = document.querySelectorAll("main section");
+    const jumpButtons = document.querySelectorAll("[data-jump]");
+
+    function setActive(tabId) {
+      tabButtons.forEach((btn) => btn.classList.toggle("active", btn.dataset.tab === tabId));
+      sections.forEach((section) => section.classList.toggle("active", section.id === tabId));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    tabButtons.forEach((btn) => btn.addEventListener("click", () => setActive(btn.dataset.tab)));
+    jumpButtons.forEach((btn) => btn.addEventListener("click", () => setActive(btn.dataset.jump)));
+  </script>
+</body>
+</html>
